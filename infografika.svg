@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#f4f6f9" />
+
+  
+  <rect x="40" y="32" width="1120" height="110" rx="14" fill="#1e3a5f" />
+  <text x="72" y="82" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">
+    Szyfrowanie asymetryczne RSA
+  </text>
+  <text x="72" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#cbd5e1">
+    Infografika edukacyjna - Zagadnienie 1 i 8 (klucze, szyfrowanie, deszyfrowanie)
+  </text>
+
+  
+  <rect x="40" y="175" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="64" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e3a5f">1. Generowanie kluczy</text>
+  <text x="64" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#334155">n = p * q (liczby pierwsze)</text>
+  <text x="64" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#475569">phi(n) = (p - 1) * (q - 1)</text>
+  <text x="64" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#475569">NWD(e, phi(n)) = 1, d = e^-1 mod phi(n)</text>
+
+  
+  <rect x="425" y="175" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="449" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e3a5f">2. Szyfrowanie</text>
+  <text x="449" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#b45309">c = m^e mod n</text>
+  <text x="449" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#475569">Klucz publiczny: (e, n)</text>
+  <text x="449" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#475569">Warunek: wiadomosc m &lt; n</text>
+
+  
+  <rect x="810" y="175" width="350" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="834" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e3a5f">3. Deszyfrowanie</text>
+  <text x="834" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#15803d">m = c^d mod n</text>
+  <text x="834" y="292" font-family="Arial, sans-serif" font-size="17" fill="#475569">Klucz prywatny: (d, n)</text>
+  <text x="834" y="325" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#475569">Dziala z twierdzenia Eulera</text>
+
+  
+  <rect x="40" y="395" width="1120" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" />
+  <text x="64" y="438" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="bold" fill="#1e3a5f">
+    Przyklad liczbowy (p = 3, q = 11, e = 7, m = 5)
+  </text>
+
+  
+  <g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">
+    <rect x="64" y="465" width="185" height="95" rx="8" fill="#e2e8f0" stroke="#64748b" />
+    <text x="156" y="495" font-size="15" fill="#475569">Parametry</text>
+    <text x="156" y="532" font-size="19" font-weight="bold" fill="#0f172a">n = 33, phi = 20</text>
+
+    <text x="272" y="520" font-size="26" font-weight="bold" fill="#64748b">-&gt;</text>
+
+    <rect x="296" y="465" width="195" height="95" rx="8" fill="#e0f2fe" stroke="#0284c7" />
+    <text x="393" y="495" font-size="15" fill="#0369a1">Klucz publiczny</text>
+    <text x="393" y="532" font-size="19" font-weight="bold" fill="#0f172a">(7, 33)</text>
+
+    <text x="514" y="520" font-size="26" font-weight="bold" fill="#64748b">-&gt;</text>
+
+    <rect x="538" y="465" width="195" height="95" rx="8" fill="#fef3c7" stroke="#d97706" />
+    <text x="635" y="495" font-size="15" fill="#92400e">Szyfrogram (c)</text>
+    <text x="635" y="532" font-size="18" font-weight="bold" fill="#0f172a">5^7 mod 33 = 14</text>
+
+    <text x="756" y="520" font-size="26" font-weight="bold" fill="#64748b">-&gt;</text>
+
+    <rect x="780" y="465" width="160" height="95" rx="8" fill="#f1f5f9" stroke="#64748b" />
+    <text x="860" y="495" font-size="15" fill="#475569">Klucz prywatny</text>
+    <text x="860" y="532" font-size="19" font-weight="bold" fill="#0f172a">(3, 33)</text>
+
+    <text x="963" y="520" font-size="26" font-weight="bold" fill="#64748b">-&gt;</text>
+
+    <rect x="987" y="465" width="143" height="95" rx="8" fill="#dcfce7" stroke="#16a34a" />
+    <text x="1058" y="495" font-size="15" fill="#15803d">Wynik (m)</text>
+    <text x="1058" y="532" font-size="18" font-weight="bold" fill="#0f172a">14^3 mod 33 = 5</text>
+  </g>
+</svg>
